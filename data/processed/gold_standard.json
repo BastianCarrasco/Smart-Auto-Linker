@@ -1,0 +1,1580 @@
+[
+  {
+    "global_id": "0zInMZkA9409oRYGYugijN",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Espejo:683643",
+    "propiedades_bim": {
+      "altura": 1.13,
+      "grosor": 0.5000000000000001,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.17.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Revestimiento de 0,50 m delante de aberturas de chimenea cuando el muro tiene resistencia al fuego menor a F-60."
+  },
+  {
+    "global_id": "0zInMZkA9409oRYGYugijN",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Espejo:683643",
+    "propiedades_bim": {
+      "altura": 1.13,
+      "grosor": 0.5000000000000001,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Clasifica los edificios según tipo de protección contra el fuego exigida a sus elementos constructivos, incluidos los muros."
+  },
+  {
+    "global_id": "0zInMZkA9409oRYGYugijN",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Espejo:683643",
+    "propiedades_bim": {
+      "altura": 1.13,
+      "grosor": 0.5000000000000001,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los muros de albañilería de ladrillo se construyen entre pilares y cadenas de hormigón armado; fija espesores mínimos."
+  },
+  {
+    "global_id": "0zInMZkA9409oRYGYugijN",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Espejo:683643",
+    "propiedades_bim": {
+      "altura": 1.13,
+      "grosor": 0.5000000000000001,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "0zInMZkA9409oRYGYugijN",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Espejo:683643",
+    "propiedades_bim": {
+      "altura": 1.13,
+      "grosor": 0.5000000000000001,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.11.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los diafragmas/tabiques (entramados verticales) deben tener un espaciamiento máximo de 0,50 m entre pies derechos."
+  },
+  {
+    "global_id": "0zInMZkA9409oRYGYugijN",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Espejo:683643",
+    "propiedades_bim": {
+      "altura": 1.13,
+      "grosor": 0.5000000000000001,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDNO",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:172921",
+    "propiedades_bim": {
+      "altura": 2.13,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.17.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Revestimiento de 0,50 m delante de aberturas de chimenea cuando el muro tiene resistencia al fuego menor a F-60."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDNO",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:172921",
+    "propiedades_bim": {
+      "altura": 2.13,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Clasifica los edificios según tipo de protección contra el fuego exigida a sus elementos constructivos, incluidos los muros."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDNO",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:172921",
+    "propiedades_bim": {
+      "altura": 2.13,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los muros de albañilería de ladrillo se construyen entre pilares y cadenas de hormigón armado; fija espesores mínimos."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDNO",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:172921",
+    "propiedades_bim": {
+      "altura": 2.13,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDNO",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:172921",
+    "propiedades_bim": {
+      "altura": 2.13,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.11.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los diafragmas/tabiques (entramados verticales) deben tener un espaciamiento máximo de 0,50 m entre pies derechos."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDNO",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:172921",
+    "propiedades_bim": {
+      "altura": 2.13,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDoX",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.8 cm:174592",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.058,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.17.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Revestimiento de 0,50 m delante de aberturas de chimenea cuando el muro tiene resistencia al fuego menor a F-60."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDoX",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.8 cm:174592",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.058,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Clasifica los edificios según tipo de protección contra el fuego exigida a sus elementos constructivos, incluidos los muros."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDoX",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.8 cm:174592",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.058,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los muros de albañilería de ladrillo se construyen entre pilares y cadenas de hormigón armado; fija espesores mínimos."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDoX",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.8 cm:174592",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.058,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDoX",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.8 cm:174592",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.058,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.11.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los diafragmas/tabiques (entramados verticales) deben tener un espaciamiento máximo de 0,50 m entre pies derechos."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDoX",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.8 cm:174592",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.058,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "3D9tUV6ybDsRVszTZwgW_m",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.3 cm:175726",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.053,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.17.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Revestimiento de 0,50 m delante de aberturas de chimenea cuando el muro tiene resistencia al fuego menor a F-60."
+  },
+  {
+    "global_id": "3D9tUV6ybDsRVszTZwgW_m",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.3 cm:175726",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.053,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Clasifica los edificios según tipo de protección contra el fuego exigida a sus elementos constructivos, incluidos los muros."
+  },
+  {
+    "global_id": "3D9tUV6ybDsRVszTZwgW_m",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.3 cm:175726",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.053,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los muros de albañilería de ladrillo se construyen entre pilares y cadenas de hormigón armado; fija espesores mínimos."
+  },
+  {
+    "global_id": "3D9tUV6ybDsRVszTZwgW_m",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.3 cm:175726",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.053,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "3D9tUV6ybDsRVszTZwgW_m",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.3 cm:175726",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.053,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.11.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los diafragmas/tabiques (entramados verticales) deben tener un espaciamiento máximo de 0,50 m entre pies derechos."
+  },
+  {
+    "global_id": "3D9tUV6ybDsRVszTZwgW_m",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.3 cm:175726",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.053,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "0RizRIGLzBQfrVcjhOBTzA",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:177186",
+    "propiedades_bim": {
+      "altura": 2.1301,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.17.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Revestimiento de 0,50 m delante de aberturas de chimenea cuando el muro tiene resistencia al fuego menor a F-60."
+  },
+  {
+    "global_id": "0RizRIGLzBQfrVcjhOBTzA",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:177186",
+    "propiedades_bim": {
+      "altura": 2.1301,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Clasifica los edificios según tipo de protección contra el fuego exigida a sus elementos constructivos, incluidos los muros."
+  },
+  {
+    "global_id": "0RizRIGLzBQfrVcjhOBTzA",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:177186",
+    "propiedades_bim": {
+      "altura": 2.1301,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los muros de albañilería de ladrillo se construyen entre pilares y cadenas de hormigón armado; fija espesores mínimos."
+  },
+  {
+    "global_id": "0RizRIGLzBQfrVcjhOBTzA",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:177186",
+    "propiedades_bim": {
+      "altura": 2.1301,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "0RizRIGLzBQfrVcjhOBTzA",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:177186",
+    "propiedades_bim": {
+      "altura": 2.1301,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.11.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los diafragmas/tabiques (entramados verticales) deben tener un espaciamiento máximo de 0,50 m entre pies derechos."
+  },
+  {
+    "global_id": "0RizRIGLzBQfrVcjhOBTzA",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:177186",
+    "propiedades_bim": {
+      "altura": 2.1301,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "0WaUbJvC96ph69yo34X7OS",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Cadena H.A.:242097",
+    "propiedades_bim": {
+      "carga_estructural": false,
+      "es_exterior": true,
+      "altura": 0.3,
+      "grosor": 0.154
+    },
+    "id_articulo": "OGUC-Art4.3.17.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Revestimiento de 0,50 m delante de aberturas de chimenea cuando el muro tiene resistencia al fuego menor a F-60."
+  },
+  {
+    "global_id": "0WaUbJvC96ph69yo34X7OS",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Cadena H.A.:242097",
+    "propiedades_bim": {
+      "carga_estructural": false,
+      "es_exterior": true,
+      "altura": 0.3,
+      "grosor": 0.154
+    },
+    "id_articulo": "OGUC-Art4.3.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Clasifica los edificios según tipo de protección contra el fuego exigida a sus elementos constructivos, incluidos los muros."
+  },
+  {
+    "global_id": "0WaUbJvC96ph69yo34X7OS",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Cadena H.A.:242097",
+    "propiedades_bim": {
+      "carga_estructural": false,
+      "es_exterior": true,
+      "altura": 0.3,
+      "grosor": 0.154
+    },
+    "id_articulo": "OGUC-Art5.6.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los muros de albañilería de ladrillo se construyen entre pilares y cadenas de hormigón armado; fija espesores mínimos."
+  },
+  {
+    "global_id": "0WaUbJvC96ph69yo34X7OS",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Cadena H.A.:242097",
+    "propiedades_bim": {
+      "carga_estructural": false,
+      "es_exterior": true,
+      "altura": 0.3,
+      "grosor": 0.154
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "0WaUbJvC96ph69yo34X7OS",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Cadena H.A.:242097",
+    "propiedades_bim": {
+      "carga_estructural": false,
+      "es_exterior": true,
+      "altura": 0.3,
+      "grosor": 0.154
+    },
+    "id_articulo": "OGUC-Art5.6.11.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los diafragmas/tabiques (entramados verticales) deben tener un espaciamiento máximo de 0,50 m entre pies derechos."
+  },
+  {
+    "global_id": "0WaUbJvC96ph69yo34X7OS",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Cadena H.A.:242097",
+    "propiedades_bim": {
+      "carga_estructural": false,
+      "es_exterior": true,
+      "altura": 0.3,
+      "grosor": 0.154
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "2wFfqlaYP0UOWSjLYq$7$J",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Revestimiento muros:628685",
+    "propiedades_bim": {
+      "altura": 2.13,
+      "grosor": 1.0,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.17.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Revestimiento de 0,50 m delante de aberturas de chimenea cuando el muro tiene resistencia al fuego menor a F-60."
+  },
+  {
+    "global_id": "2wFfqlaYP0UOWSjLYq$7$J",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Revestimiento muros:628685",
+    "propiedades_bim": {
+      "altura": 2.13,
+      "grosor": 1.0,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Clasifica los edificios según tipo de protección contra el fuego exigida a sus elementos constructivos, incluidos los muros."
+  },
+  {
+    "global_id": "2wFfqlaYP0UOWSjLYq$7$J",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Revestimiento muros:628685",
+    "propiedades_bim": {
+      "altura": 2.13,
+      "grosor": 1.0,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los muros de albañilería de ladrillo se construyen entre pilares y cadenas de hormigón armado; fija espesores mínimos."
+  },
+  {
+    "global_id": "2wFfqlaYP0UOWSjLYq$7$J",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Revestimiento muros:628685",
+    "propiedades_bim": {
+      "altura": 2.13,
+      "grosor": 1.0,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "2wFfqlaYP0UOWSjLYq$7$J",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Revestimiento muros:628685",
+    "propiedades_bim": {
+      "altura": 2.13,
+      "grosor": 1.0,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.11.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los diafragmas/tabiques (entramados verticales) deben tener un espaciamiento máximo de 0,50 m entre pies derechos."
+  },
+  {
+    "global_id": "2wFfqlaYP0UOWSjLYq$7$J",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Revestimiento muros:628685",
+    "propiedades_bim": {
+      "altura": 2.13,
+      "grosor": 1.0,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "1DpdAadg9Fj83N0LWZNOqJ",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Cerámica baños:686487",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.5000000000000001,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.17.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Revestimiento de 0,50 m delante de aberturas de chimenea cuando el muro tiene resistencia al fuego menor a F-60."
+  },
+  {
+    "global_id": "1DpdAadg9Fj83N0LWZNOqJ",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Cerámica baños:686487",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.5000000000000001,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Clasifica los edificios según tipo de protección contra el fuego exigida a sus elementos constructivos, incluidos los muros."
+  },
+  {
+    "global_id": "1DpdAadg9Fj83N0LWZNOqJ",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Cerámica baños:686487",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.5000000000000001,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los muros de albañilería de ladrillo se construyen entre pilares y cadenas de hormigón armado; fija espesores mínimos."
+  },
+  {
+    "global_id": "1DpdAadg9Fj83N0LWZNOqJ",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Cerámica baños:686487",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.5000000000000001,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "1DpdAadg9Fj83N0LWZNOqJ",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Cerámica baños:686487",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.5000000000000001,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.11.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los diafragmas/tabiques (entramados verticales) deben tener un espaciamiento máximo de 0,50 m entre pies derechos."
+  },
+  {
+    "global_id": "1DpdAadg9Fj83N0LWZNOqJ",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Cerámica baños:686487",
+    "propiedades_bim": {
+      "altura": 2.43,
+      "grosor": 0.5000000000000001,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWLg",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:841851",
+    "propiedades_bim": {
+      "altura": 0.14,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": true
+    },
+    "id_articulo": "OGUC-Art4.3.17.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Revestimiento de 0,50 m delante de aberturas de chimenea cuando el muro tiene resistencia al fuego menor a F-60."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWLg",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:841851",
+    "propiedades_bim": {
+      "altura": 0.14,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": true
+    },
+    "id_articulo": "OGUC-Art4.3.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Clasifica los edificios según tipo de protección contra el fuego exigida a sus elementos constructivos, incluidos los muros."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWLg",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:841851",
+    "propiedades_bim": {
+      "altura": 0.14,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": true
+    },
+    "id_articulo": "OGUC-Art5.6.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los muros de albañilería de ladrillo se construyen entre pilares y cadenas de hormigón armado; fija espesores mínimos."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWLg",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:841851",
+    "propiedades_bim": {
+      "altura": 0.14,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": true
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWLg",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:841851",
+    "propiedades_bim": {
+      "altura": 0.14,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": true
+    },
+    "id_articulo": "OGUC-Art5.6.11.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los diafragmas/tabiques (entramados verticales) deben tener un espaciamiento máximo de 0,50 m entre pies derechos."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWLg",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Muro albañilería:841851",
+    "propiedades_bim": {
+      "altura": 0.14,
+      "grosor": 0.154,
+      "es_exterior": false,
+      "carga_estructural": true
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWUr",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.3 cm:842404",
+    "propiedades_bim": {
+      "altura": 1.3463,
+      "grosor": 0.053,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.17.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Revestimiento de 0,50 m delante de aberturas de chimenea cuando el muro tiene resistencia al fuego menor a F-60."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWUr",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.3 cm:842404",
+    "propiedades_bim": {
+      "altura": 1.3463,
+      "grosor": 0.053,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art4.3.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Clasifica los edificios según tipo de protección contra el fuego exigida a sus elementos constructivos, incluidos los muros."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWUr",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.3 cm:842404",
+    "propiedades_bim": {
+      "altura": 1.3463,
+      "grosor": 0.053,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los muros de albañilería de ladrillo se construyen entre pilares y cadenas de hormigón armado; fija espesores mínimos."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWUr",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.3 cm:842404",
+    "propiedades_bim": {
+      "altura": 1.3463,
+      "grosor": 0.053,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWUr",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.3 cm:842404",
+    "propiedades_bim": {
+      "altura": 1.3463,
+      "grosor": 0.053,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.11.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los diafragmas/tabiques (entramados verticales) deben tener un espaciamiento máximo de 0,50 m entre pies derechos."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWUr",
+    "ifc_class": "IfcWall",
+    "nombre_bim": "Muro básico:Tabiquería 5.3 cm:842404",
+    "propiedades_bim": {
+      "altura": 1.3463,
+      "grosor": 0.053,
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "2cs4iLGhb5uhL$wTGPgWE3",
+    "ifc_class": "IfcWindow",
+    "nombre_bim": "K-LINE COULISSANT RENO-tunnel-KLBC2R-2V-AL:V1 199.6:556957",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 1.63,
+      "grosor": 1.996,
+      "area": 3.25348
+    },
+    "id_articulo": "OGUC-Art4.1.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los locales habitables deben tener al menos una ventana con distancia mínima libre horizontal de 1,5 m para dormitorios."
+  },
+  {
+    "global_id": "2cs4iLGhb5uhL$wTGPgWE3",
+    "ifc_class": "IfcWindow",
+    "nombre_bim": "K-LINE COULISSANT RENO-tunnel-KLBC2R-2V-AL:V1 199.6:556957",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 1.63,
+      "grosor": 1.996,
+      "area": 3.25348
+    },
+    "id_articulo": "OGUC-Art4.14.10.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Las ventanas de locales de trabajo deben permitir una renovación mínima de aire cuando no hay medios mecánicos."
+  },
+  {
+    "global_id": "2cs4iLGhb5uhL$wTGPgl$6",
+    "ifc_class": "IfcWindow",
+    "nombre_bim": "Windows_Opening-Slide_Strugal_S70P_Two-Leaf_INT:V1 118.84 cm:558040",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 1.18,
+      "grosor": 1.1884,
+      "area": 1.402312
+    },
+    "id_articulo": "OGUC-Art4.1.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los locales habitables deben tener al menos una ventana con distancia mínima libre horizontal de 1,5 m para dormitorios."
+  },
+  {
+    "global_id": "2cs4iLGhb5uhL$wTGPgl$6",
+    "ifc_class": "IfcWindow",
+    "nombre_bim": "Windows_Opening-Slide_Strugal_S70P_Two-Leaf_INT:V1 118.84 cm:558040",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 1.18,
+      "grosor": 1.1884,
+      "area": 1.402312
+    },
+    "id_articulo": "OGUC-Art4.14.10.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Las ventanas de locales de trabajo deben permitir una renovación mínima de aire cuando no hay medios mecánicos."
+  },
+  {
+    "global_id": "2cs4iLGhb5uhL$wTGPglaH",
+    "ifc_class": "IfcWindow",
+    "nombre_bim": "Windows_Opening-Slide_Strugal_S70P_Two-Leaf_INT:V1 137 cm:558351",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 1.18,
+      "grosor": 1.37,
+      "area": 1.6166
+    },
+    "id_articulo": "OGUC-Art4.1.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los locales habitables deben tener al menos una ventana con distancia mínima libre horizontal de 1,5 m para dormitorios."
+  },
+  {
+    "global_id": "2cs4iLGhb5uhL$wTGPglaH",
+    "ifc_class": "IfcWindow",
+    "nombre_bim": "Windows_Opening-Slide_Strugal_S70P_Two-Leaf_INT:V1 137 cm:558351",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 1.18,
+      "grosor": 1.37,
+      "area": 1.6166
+    },
+    "id_articulo": "OGUC-Art4.14.10.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Las ventanas de locales de trabajo deben permitir una renovación mínima de aire cuando no hay medios mecánicos."
+  },
+  {
+    "global_id": "3dYM5MxH95svD78cySjSOB",
+    "ifc_class": "IfcWindow",
+    "nombre_bim": "Windows_Opening-Slide_Strugal_S70P_Two-Leaf_INT:V1 103.2 cm:560628",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 0.9,
+      "grosor": 1.032,
+      "area": 0.9288000000000001
+    },
+    "id_articulo": "OGUC-Art4.1.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los locales habitables deben tener al menos una ventana con distancia mínima libre horizontal de 1,5 m para dormitorios."
+  },
+  {
+    "global_id": "3dYM5MxH95svD78cySjSOB",
+    "ifc_class": "IfcWindow",
+    "nombre_bim": "Windows_Opening-Slide_Strugal_S70P_Two-Leaf_INT:V1 103.2 cm:560628",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 0.9,
+      "grosor": 1.032,
+      "area": 0.9288000000000001
+    },
+    "id_articulo": "OGUC-Art4.14.10.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Las ventanas de locales de trabajo deben permitir una renovación mínima de aire cuando no hay medios mecánicos."
+  },
+  {
+    "global_id": "1FTliMtI14sRWv1mS0uf57",
+    "ifc_class": "IfcWindow",
+    "nombre_bim": "Ventana simple:V3 56 cm:833707",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 0.97,
+      "grosor": 0.56,
+      "area": 0.5431999999999999
+    },
+    "id_articulo": "OGUC-Art4.1.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los locales habitables deben tener al menos una ventana con distancia mínima libre horizontal de 1,5 m para dormitorios."
+  },
+  {
+    "global_id": "1FTliMtI14sRWv1mS0uf57",
+    "ifc_class": "IfcWindow",
+    "nombre_bim": "Ventana simple:V3 56 cm:833707",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 0.97,
+      "grosor": 0.56,
+      "area": 0.5431999999999999
+    },
+    "id_articulo": "OGUC-Art4.14.10.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Las ventanas de locales de trabajo deben permitir una renovación mínima de aire cuando no hay medios mecánicos."
+  },
+  {
+    "global_id": "2qpkJYIgP1jeeLvUvx92IO",
+    "ifc_class": "IfcDoor",
+    "nombre_bim": "M_Puerta-Interior-Simple-Paneles_planos-Madera:Puerta 89 cm:233857",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 2.0,
+      "grosor": 0.84,
+      "area": 1.68
+    },
+    "id_articulo": "OGUC-Art4.2.23.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho mínimo de las puertas debe cumplir lo establecido en el Art. 4.2.5 sumando los anchos individuales de las hojas."
+  },
+  {
+    "global_id": "2qpkJYIgP1jeeLvUvx92IO",
+    "ifc_class": "IfcDoor",
+    "nombre_bim": "M_Puerta-Interior-Simple-Paneles_planos-Madera:Puerta 89 cm:233857",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 2.0,
+      "grosor": 0.84,
+      "area": 1.68
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "2qpkJYIgP1jeeLvUvx91IQ",
+    "ifc_class": "IfcDoor",
+    "nombre_bim": "M_Puerta-Interior-Simple-Paneles_planos-Madera:M_Puerta-Interior-Simple-Paneles_planos-Madera:237955",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 2.0,
+      "grosor": 0.8,
+      "area": 1.6
+    },
+    "id_articulo": "OGUC-Art4.2.23.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho mínimo de las puertas debe cumplir lo establecido en el Art. 4.2.5 sumando los anchos individuales de las hojas."
+  },
+  {
+    "global_id": "2qpkJYIgP1jeeLvUvx91IQ",
+    "ifc_class": "IfcDoor",
+    "nombre_bim": "M_Puerta-Interior-Simple-Paneles_planos-Madera:M_Puerta-Interior-Simple-Paneles_planos-Madera:237955",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 2.0,
+      "grosor": 0.8,
+      "area": 1.6
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "17iFiMZaPC1g$DYo6M6DKp",
+    "ifc_class": "IfcDoor",
+    "nombre_bim": "M_Puerta-Interior-Simple-6_paneles-Madera:M_Puerta-Interior-Simple-6_paneles-Madera:238463",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 2.0587,
+      "grosor": 0.85,
+      "area": 1.749895
+    },
+    "id_articulo": "OGUC-Art4.2.23.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho mínimo de las puertas debe cumplir lo establecido en el Art. 4.2.5 sumando los anchos individuales de las hojas."
+  },
+  {
+    "global_id": "17iFiMZaPC1g$DYo6M6DKp",
+    "ifc_class": "IfcDoor",
+    "nombre_bim": "M_Puerta-Interior-Simple-6_paneles-Madera:M_Puerta-Interior-Simple-6_paneles-Madera:238463",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "altura": 2.0587,
+      "grosor": 0.85,
+      "area": 1.749895
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDwZ",
+    "ifc_class": "IfcColumn",
+    "nombre_bim": "Pilar rectangular:P. 15.4/55.3:174082",
+    "propiedades_bim": {
+      "es_exterior": false
+    },
+    "id_articulo": "OGUC-Art5.6.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los pilares de hormigón armado se colocan en las intersecciones de muros; exige pilar si la distancia excede 1,8x la altura del piso o 6 m."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDwZ",
+    "ifc_class": "IfcColumn",
+    "nombre_bim": "Pilar rectangular:P. 15.4/55.3:174082",
+    "propiedades_bim": {
+      "es_exterior": false
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "0vfI4X7QDAQ8Z4IPIseDwZ",
+    "ifc_class": "IfcColumn",
+    "nombre_bim": "Pilar rectangular:P. 15.4/55.3:174082",
+    "propiedades_bim": {
+      "es_exterior": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "08lI_mQr949B5kxZ2vcaOX",
+    "ifc_class": "IfcColumn",
+    "nombre_bim": "Pilar rectangular:P. 40.6/15.4:240022",
+    "propiedades_bim": {
+      "es_exterior": false
+    },
+    "id_articulo": "OGUC-Art5.6.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los pilares de hormigón armado se colocan en las intersecciones de muros; exige pilar si la distancia excede 1,8x la altura del piso o 6 m."
+  },
+  {
+    "global_id": "08lI_mQr949B5kxZ2vcaOX",
+    "ifc_class": "IfcColumn",
+    "nombre_bim": "Pilar rectangular:P. 40.6/15.4:240022",
+    "propiedades_bim": {
+      "es_exterior": false
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "08lI_mQr949B5kxZ2vcaOX",
+    "ifc_class": "IfcColumn",
+    "nombre_bim": "Pilar rectangular:P. 40.6/15.4:240022",
+    "propiedades_bim": {
+      "es_exterior": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "380N8fg4H7SQwLkRiPA2gI",
+    "ifc_class": "IfcColumn",
+    "nombre_bim": "Pilar rectangular:P. 15.4/32:241087",
+    "propiedades_bim": {
+      "es_exterior": false
+    },
+    "id_articulo": "OGUC-Art5.6.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los pilares de hormigón armado se colocan en las intersecciones de muros; exige pilar si la distancia excede 1,8x la altura del piso o 6 m."
+  },
+  {
+    "global_id": "380N8fg4H7SQwLkRiPA2gI",
+    "ifc_class": "IfcColumn",
+    "nombre_bim": "Pilar rectangular:P. 15.4/32:241087",
+    "propiedades_bim": {
+      "es_exterior": false
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "380N8fg4H7SQwLkRiPA2gI",
+    "ifc_class": "IfcColumn",
+    "nombre_bim": "Pilar rectangular:P. 15.4/32:241087",
+    "propiedades_bim": {
+      "es_exterior": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "0WaUbJvC96ph69yo34X7TH",
+    "ifc_class": "IfcColumn",
+    "nombre_bim": "Pilar rectangular:P. 15.4/32:241916",
+    "propiedades_bim": {
+      "es_exterior": false
+    },
+    "id_articulo": "OGUC-Art5.6.3.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los pilares de hormigón armado se colocan en las intersecciones de muros; exige pilar si la distancia excede 1,8x la altura del piso o 6 m."
+  },
+  {
+    "global_id": "0WaUbJvC96ph69yo34X7TH",
+    "ifc_class": "IfcColumn",
+    "nombre_bim": "Pilar rectangular:P. 15.4/32:241916",
+    "propiedades_bim": {
+      "es_exterior": false
+    },
+    "id_articulo": "OGUC-Art5.6.4.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "El ancho del pilar entre muros no puede ser menor que el espesor del propio muro (mínimo 0,15 m)."
+  },
+  {
+    "global_id": "0WaUbJvC96ph69yo34X7TH",
+    "ifc_class": "IfcColumn",
+    "nombre_bim": "Pilar rectangular:P. 15.4/32:241916",
+    "propiedades_bim": {
+      "es_exterior": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "2h6WcMIMT8CATRZI8IkhHR",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Suelo interior:559017",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.4.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Fija las sobrecargas mínimas de cálculo para techos horizontales o de baja inclinación."
+  },
+  {
+    "global_id": "2h6WcMIMT8CATRZI8IkhHR",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Suelo interior:559017",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.9.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los entramados (que incluyen losas de piso tipo entramado de madera) deben cumplir condiciones de peso propio."
+  },
+  {
+    "global_id": "2h6WcMIMT8CATRZI8IkhHR",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Suelo interior:559017",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "3dYM5MxH95svD78cySjS1c",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Por defecto - 30 cm:560025",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false,
+      "grosor": 13.0
+    },
+    "id_articulo": "OGUC-Art5.4.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Fija las sobrecargas mínimas de cálculo para techos horizontales o de baja inclinación."
+  },
+  {
+    "global_id": "3dYM5MxH95svD78cySjS1c",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Por defecto - 30 cm:560025",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false,
+      "grosor": 13.0
+    },
+    "id_articulo": "OGUC-Art5.6.9.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los entramados (que incluyen losas de piso tipo entramado de madera) deben cumplir condiciones de peso propio."
+  },
+  {
+    "global_id": "3dYM5MxH95svD78cySjS1c",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Por defecto - 30 cm:560025",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false,
+      "grosor": 13.0
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "2EfjuoiSf83eR$bBRre$HQ",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Acera 20 cm:726716",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.4.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Fija las sobrecargas mínimas de cálculo para techos horizontales o de baja inclinación."
+  },
+  {
+    "global_id": "2EfjuoiSf83eR$bBRre$HQ",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Acera 20 cm:726716",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.9.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los entramados (que incluyen losas de piso tipo entramado de madera) deben cumplir condiciones de peso propio."
+  },
+  {
+    "global_id": "2EfjuoiSf83eR$bBRre$HQ",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Acera 20 cm:726716",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "1FTliMtI14sRWv1mS0ukP1",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Acera 20 cm:839597",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.4.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Fija las sobrecargas mínimas de cálculo para techos horizontales o de baja inclinación."
+  },
+  {
+    "global_id": "1FTliMtI14sRWv1mS0ukP1",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Acera 20 cm:839597",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.9.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los entramados (que incluyen losas de piso tipo entramado de madera) deben cumplir condiciones de peso propio."
+  },
+  {
+    "global_id": "1FTliMtI14sRWv1mS0ukP1",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Acera 20 cm:839597",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "1FTliMtI14sRWv1mK0ukP1",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Acera 20 cm:839597",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.4.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Fija las sobrecargas mínimas de cálculo para techos horizontales o de baja inclinación."
+  },
+  {
+    "global_id": "1FTliMtI14sRWv1mK0ukP1",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Acera 20 cm:839597",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.6.9.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Los entramados (que incluyen losas de piso tipo entramado de madera) deben cumplir condiciones de peso propio."
+  },
+  {
+    "global_id": "1FTliMtI14sRWv1mK0ukP1",
+    "ifc_class": "IfcSlab",
+    "nombre_bim": "Suelo:Acera 20 cm:839597",
+    "propiedades_bim": {
+      "es_exterior": false,
+      "carga_estructural": false
+    },
+    "id_articulo": "OGUC-Art5.1.7.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Toda edificación debe ejecutarse conforme a un proyecto de cálculo estructural suscrito por un ingeniero."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWVb",
+    "ifc_class": "IfcRoof",
+    "nombre_bim": "Cubierta básica:Bajo cubierta:842484",
+    "propiedades_bim": {
+      "es_exterior": true
+    },
+    "id_articulo": "OGUC-Art5.4.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Fija las sobrecargas mínimas de cálculo para techos horizontales o de baja inclinación."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWVb",
+    "ifc_class": "IfcRoof",
+    "nombre_bim": "Cubierta básica:Bajo cubierta:842484",
+    "propiedades_bim": {
+      "es_exterior": true
+    },
+    "id_articulo": "OGUC-Art4.1.16.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "En edificios de 3+ pisos con línea de edificación coincidente con la línea oficial, regula la evacuación de aguas lluvias de la cubierta."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWQH",
+    "ifc_class": "IfcRoof",
+    "nombre_bim": "Cubierta básica:Bajo cubierta:842624",
+    "propiedades_bim": {
+      "es_exterior": true
+    },
+    "id_articulo": "OGUC-Art5.4.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Fija las sobrecargas mínimas de cálculo para techos horizontales o de baja inclinación."
+  },
+  {
+    "global_id": "3ngF6Cb895WQailv1LTWQH",
+    "ifc_class": "IfcRoof",
+    "nombre_bim": "Cubierta básica:Bajo cubierta:842624",
+    "propiedades_bim": {
+      "es_exterior": true
+    },
+    "id_articulo": "OGUC-Art4.1.16.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "En edificios de 3+ pisos con línea de edificación coincidente con la línea oficial, regula la evacuación de aguas lluvias de la cubierta."
+  },
+  {
+    "global_id": "2ALJjlvJzALu7cgYe0bbqw",
+    "ifc_class": "IfcRoof",
+    "nombre_bim": "Cubierta básica:Cubierta - por defecto - 30 cm:876614",
+    "propiedades_bim": {
+      "es_exterior": true
+    },
+    "id_articulo": "OGUC-Art5.4.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Fija las sobrecargas mínimas de cálculo para techos horizontales o de baja inclinación."
+  },
+  {
+    "global_id": "2ALJjlvJzALu7cgYe0bbqw",
+    "ifc_class": "IfcRoof",
+    "nombre_bim": "Cubierta básica:Cubierta - por defecto - 30 cm:876614",
+    "propiedades_bim": {
+      "es_exterior": true
+    },
+    "id_articulo": "OGUC-Art4.1.16.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "En edificios de 3+ pisos con línea de edificación coincidente con la línea oficial, regula la evacuación de aguas lluvias de la cubierta."
+  },
+  {
+    "global_id": "2ALJjlvJzALu7cgYe0bbo5",
+    "ifc_class": "IfcRoof",
+    "nombre_bim": "Cubierta básica:Cubierta - por defecto - 30 cm:877049",
+    "propiedades_bim": {
+      "es_exterior": true
+    },
+    "id_articulo": "OGUC-Art5.4.2.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "Fija las sobrecargas mínimas de cálculo para techos horizontales o de baja inclinación."
+  },
+  {
+    "global_id": "2ALJjlvJzALu7cgYe0bbo5",
+    "ifc_class": "IfcRoof",
+    "nombre_bim": "Cubierta básica:Cubierta - por defecto - 30 cm:877049",
+    "propiedades_bim": {
+      "es_exterior": true
+    },
+    "id_articulo": "OGUC-Art4.1.16.",
+    "fuente": "OGUC",
+    "relevante": true,
+    "nota": "En edificios de 3+ pisos con línea de edificación coincidente con la línea oficial, regula la evacuación de aguas lluvias de la cubierta."
+  }
+]

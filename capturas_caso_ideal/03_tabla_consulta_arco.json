@@ -1,0 +1,15 @@
+[
+  {
+    "muro": "Muro básico:Muro albañilería:172921",
+    "material": "Ladrillo cerámico macizo",
+    "espesor_cm": 15.4,
+    "articulo": "OGUC-Art5.6.2.",
+    "relacion": "CUMPLE_CON",
+    "score": 0.8585,
+    "verificacion": "espesor 15.4 cm >= 14 cm mínimo (muro interior, OGUC Art. 5.6.2)",
+    "nivel": "Nivel 1",
+    "sensor": "electricity_3",
+    "valor_kWh": 0.1859,
+    "match": "ideal"
+  }
+]

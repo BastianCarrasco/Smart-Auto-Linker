@@ -1,0 +1,182 @@
+[
+  {
+    "sensor_id": "electricity_13",
+    "tipo": "electricity",
+    "unidad": "kWh",
+    "ultimo_valor": 0.0,
+    "timestamp": "2026-04-05T23:47:00+00:00",
+    "nombre": "Sensor electricity #13",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "electricity_14",
+    "tipo": "electricity",
+    "unidad": "kWh",
+    "ultimo_valor": 0.0,
+    "timestamp": "2026-03-30T23:56:00+00:00",
+    "nombre": "Sensor electricity #14",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "electricity_15",
+    "tipo": "electricity",
+    "unidad": "kWh",
+    "ultimo_valor": 0.0,
+    "timestamp": "2026-04-02T23:59:00+00:00",
+    "nombre": "Sensor electricity #15",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "electricity_3",
+    "tipo": "electricity",
+    "unidad": "kWh",
+    "ultimo_valor": 0.1859,
+    "timestamp": "2026-04-05T23:46:00+00:00",
+    "nombre": "Sensor electricity #3",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "electricity_4",
+    "tipo": "electricity",
+    "unidad": "kWh",
+    "ultimo_valor": 0.0084,
+    "timestamp": "2026-04-05T23:43:00+00:00",
+    "nombre": "Sensor electricity #4",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "electricity_5",
+    "tipo": "electricity",
+    "unidad": "kWh",
+    "ultimo_valor": 0.0907,
+    "timestamp": "2026-03-24T23:59:00+00:00",
+    "nombre": "Sensor electricity #5",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "fuel_10",
+    "tipo": "fuel",
+    "unidad": "L",
+    "ultimo_valor": 0.4956,
+    "timestamp": "2026-04-05T16:40:00+00:00",
+    "nombre": "Sensor fuel #10",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "fuel_11",
+    "tipo": "fuel",
+    "unidad": "L",
+    "ultimo_valor": 11.8267,
+    "timestamp": "2026-04-04T17:49:00+00:00",
+    "nombre": "Sensor fuel #11",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "fuel_12",
+    "tipo": "fuel",
+    "unidad": "L",
+    "ultimo_valor": 17.1059,
+    "timestamp": "2026-04-03T12:21:00+00:00",
+    "nombre": "Sensor fuel #12",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "fuel_6",
+    "tipo": "fuel",
+    "unidad": "L",
+    "ultimo_valor": 0.0,
+    "timestamp": "2026-04-05T14:44:00+00:00",
+    "nombre": "Sensor fuel #6",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "fuel_7",
+    "tipo": "fuel",
+    "unidad": "L",
+    "ultimo_valor": 4.8584,
+    "timestamp": "2026-04-05T20:47:00+00:00",
+    "nombre": "Sensor fuel #7",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "fuel_8",
+    "tipo": "fuel",
+    "unidad": "L",
+    "ultimo_valor": 2.382,
+    "timestamp": "2026-04-05T03:35:00+00:00",
+    "nombre": "Sensor fuel #8",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "fuel_9",
+    "tipo": "fuel",
+    "unidad": "L",
+    "ultimo_valor": 25.4732,
+    "timestamp": "2026-04-03T23:49:00+00:00",
+    "nombre": "Sensor fuel #9",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "telemetry_10",
+    "tipo": "telemetry",
+    "unidad": "rpm",
+    "ultimo_valor": 0.0,
+    "timestamp": "2026-04-05T15:21:30+00:00",
+    "nombre": "Sensor telemetry #10",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "telemetry_11",
+    "tipo": "telemetry",
+    "unidad": "rpm",
+    "ultimo_valor": 0.0,
+    "timestamp": "2026-04-05T16:15:02+00:00",
+    "nombre": "Sensor telemetry #11",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "telemetry_12",
+    "tipo": "telemetry",
+    "unidad": "rpm",
+    "ultimo_valor": 0.0,
+    "timestamp": "2026-04-05T06:36:47+00:00",
+    "nombre": "Sensor telemetry #12",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "telemetry_6",
+    "tipo": "telemetry",
+    "unidad": "rpm",
+    "ultimo_valor": 0.0,
+    "timestamp": "2026-04-05T07:32:09+00:00",
+    "nombre": "Sensor telemetry #6",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "telemetry_7",
+    "tipo": "telemetry",
+    "unidad": "rpm",
+    "ultimo_valor": 0.0,
+    "timestamp": "2026-04-03T16:06:14+00:00",
+    "nombre": "Sensor telemetry #7",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "telemetry_8",
+    "tipo": "telemetry",
+    "unidad": "rpm",
+    "ultimo_valor": 0.0,
+    "timestamp": "2026-04-05T14:49:49+00:00",
+    "nombre": "Sensor telemetry #8",
+    "es_sintetico": true
+  },
+  {
+    "sensor_id": "telemetry_9",
+    "tipo": "telemetry",
+    "unidad": "rpm",
+    "ultimo_valor": 0.0,
+    "timestamp": "2026-04-05T14:43:49+00:00",
+    "nombre": "Sensor telemetry #9",
+    "es_sintetico": true
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "Linea base (solo vectorial)": {
+    "context_precision": 0.1419,
+    "recall@5": 0.1828,
+    "recall@10": 0.3441,
+    "mrr": 0.3814,
+    "n_consultas": 31
+  },
+  "Hibrido (vectorial + BM25)": {
+    "context_precision": 0.1419,
+    "recall@5": 0.2043,
+    "recall@10": 0.3441,
+    "mrr": 0.3759,
+    "n_consultas": 31
+  },
+  "GraphRAG completo": {
+    "context_precision": 0.1419,
+    "recall@5": 0.2043,
+    "recall@10": 0.3441,
+    "mrr": 0.3759,
+    "n_consultas": 31
+  }
+}

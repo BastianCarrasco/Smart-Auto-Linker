@@ -1,0 +1,9 @@
+* text=auto
+
+# Binarios: nunca convertir finales de línea
+*.pdf binary
+*.png binary
+*.jpg binary
+
+# Modelo IFC grande (67 MB) en Git LFS
+*.ifc filter=lfs diff=lfs merge=lfs -text
